@@ -1,38 +1,31 @@
-# Hi, I'm Trieu Vi 👋
+<div align="center">
 
-**Software engineer. I turn complex problems into simple, reliable software.**
+### Hi, I'm Trieu Vi 👋
 
-I believe good software is quiet: it does its job, explains itself, and stays out of the way. Getting there takes clear thinking before the first line of code and care long after it ships.
+Passionate about **Artificial Intelligence**, **Python programming**, and **Digital Marketing**.<br>
+I value minimalism, clarity, and attention to detail — whether writing code, building AI workflows, or crafting digital strategies.
 
----
+**📫 Connect with me**<br>
+ [Email](mailto:nntv.one.inc@gmail.com)
 
-### 🧭 How I Work
-
-- **Understand first.** A well-defined problem is worth more than a clever solution.
-- **Design for change.** Clear boundaries, small modules, honest names.
-- **Keep it simple.** Every dependency and abstraction has to earn its place.
-- **Verify, don't assume.** Tests, reviews, and measurements over gut feeling.
-- **Finish well.** Error states, edge cases, and documentation are part of the product.
+</div>
 
 ---
 
-### 🛠 Tech Stack
+#### 🔭 Currently Learning
 
-| Area | Tools |
-|---|---|
-| Languages | TypeScript · JavaScript · Python · SQL |
-| Frontend | React · Next.js |
-| Backend & Data | Node.js · PostgreSQL |
-| Delivery | Git · Docker · Linux · GitHub Actions |
+* **CS50’s Introduction to Programming with Python (CS50P)** — *HarvardX (In Progress)*
+* **CS50’s Introduction to Artificial Intelligence with Python (CS50AI)** — *HarvardX (In Progress)*
 
----
+#### 📜 Certifications & Badges
 
-### ✅ What to Expect from My Repositories
+| **Artificial Intelligence** | |
+| :--- | :--- |
+| [Explore Generative AI with the Gemini API in Vertex AI](link-verify) | *Google Cloud Skill Badge · Dec 2026* |
+| [Introduction to Generative AI](link-verify) | *Google Cloud Skill Badge · Dec 2026* |
+| [OpenAI Badge](link-verify) | *OpenAI · Dec 2026* |
+| [AI Fluency Badge](link-verify) | *Anthropic · Dec 2026* |
 
-- A README that explains what the project does, why it exists, and how to run it
-- A readable structure and meaningful commit messages
-- Key decisions and trade-offs written down
-
----
-
-> *Simplicity is what remains after the hard work is done.*
+| **Digital Marketing** | |
+| :--- | :--- |
+| [Digital Marketing Certified](link-verify) | *HubSpot Academy · Dec 2026 – Jan 2029* |
